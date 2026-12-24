@@ -1,0 +1,8 @@
+{
+  "name": "LLMChess",
+  "description": "Play chaotic and classic chess against AI models with custom Horde and OpenAI-compatible endpoints, thoughts inspection, encryption, and Stockfish autoplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
